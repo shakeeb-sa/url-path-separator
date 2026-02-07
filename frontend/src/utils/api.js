@@ -1,9 +1,10 @@
 import axios from 'axios';
 
 const API = axios.create({
+    // Logic: If on your laptop, use localhost. If on the web, use Vercel.
     baseURL: window.location.hostname === 'localhost' 
         ? 'http://localhost:5000/api' 
-        : 'https://path-separator.vercel.app/api' 
+        : 'https://url-path-separator.vercel.app/api' 
 });
 
 // Automatically attach JWT token to every request

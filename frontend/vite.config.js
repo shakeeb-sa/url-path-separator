@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  // repository name is url-path-separator
+  // Ensures the path is correct only when building for the live site
   base: process.env.NODE_ENV === 'production' ? '/url-path-separator/' : '/',
 })
